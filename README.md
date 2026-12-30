@@ -92,6 +92,8 @@ variants; [HARNESS](docs/HARNESS.md) is how one is accepted.
 
 ## Install
 
+**v0.3.2** (2026-12-29) is the current release. Maintenance release: rebuilt with a repaired Switch toolchain. It fixes a memory error that could cause crashes; nothing else changed. It behaves as v0.3.1, described below. Tested in Eden, not yet on a Switch. [Download](https://git.syntaxbyexample.com/intpa/ssbu-fx-control/releases/tag/v0.3.2)
+
 Download the [0.3.0 NRO and manifest](https://git.syntaxbyexample.com/intpa/ssbu-fx-control/releases/tag/v0.3.0).
 
 1. Copy `libssbu_fx_control.nro` to
