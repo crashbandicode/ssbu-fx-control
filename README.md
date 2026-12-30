@@ -56,6 +56,8 @@ With [Online Deluxe](https://git.syntaxbyexample.com/intpa/ssbu-online-deluxe-re
 
 ## Install
 
+**v0.3.2** (2026-12-29) is the current release. Maintenance release: rebuilt with a repaired Switch toolchain. It fixes a memory error that could cause crashes; nothing else changed. It behaves as v0.3.1. Tested in Eden, not yet on a Switch. [Download](https://git.syntaxbyexample.com/intpa/ssbu-fx-control/releases/tag/v0.3.2)
+
 FX Control v0.3.0 (2026-10-24) is for players who want simpler backgrounds on eleven normal stages.
 
 ### What you need
